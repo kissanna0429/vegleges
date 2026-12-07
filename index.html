@@ -4,25 +4,39 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kis Anna - Portfólió</title>
-    <link rel="stylesheet" href="css/default.css" />
-    <link rel="stylesheet" href="css/navbar.css" />
-
-    <script src="js/navbar.js" defer></script>
+    <link rel="stylesheet" href="css/defaults.css?v=1" />
+    <link rel="stylesheet" href="css/navbar.css?v=1.1" />
+    <link rel="stylesheet" href="css/welcome.css?v=1" />
+    <script src="js/navbar.js?v=1" defer></script>
   </head>
   <body>
     <div class="navbar">
       <h1>Kis Anna</h1>
       <ul>
-        <li><a href="bemutatkozas.html">Bemtatkozás</a></li>
-        <li><a href="tanulmanyaim.html">Tanulmányaim</a></li>
-        <li><a href="projektjeim.html">Projektjeim</a></li>
-        <button id="open-menu">
-          <img src="img/menu.svg" />
-        </button>
-        <button id="close-menu">
-          <img src="img/close.svg" />
-        </button>
+        <li><a href="#bemutatkozas">Bemutatkozás</a></li>
+        <li><a href="#tanulmanyaim">Tanulmányaim</a></li>
+        <li><a href="#projektjeim">Projektjeim</a></li>
       </ul>
+      <button id="open-menu" class="open" onclick="openMenu()">
+        <img src="img/menu.svg" />
+      </button>
+      <button id="close-menu" onclick="closeMenu()">
+        <img src="img/close.svg" />
+      </button>
+    </div>
+
+    <div class="welcome">
+      <div>
+        <h1>Üdvözöllek az oldalon!</h1>
+        <p>
+          Ez a portfólió oldalam, ahol bemutatom, hogy ki vagyok és mit
+          csináltam az elmúlt 5 évben...
+        </p>
+        <a href="#elerhetosegek">Elérhetőségek</a>
+      </div>
+      <div>
+        <img src="img/anna.jpg" alt="Anna" />
+      </div>
     </div>
   </body>
 </html>
